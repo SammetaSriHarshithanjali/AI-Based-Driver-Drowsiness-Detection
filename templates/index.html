@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>AI Driver Monitoring System</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<h1>🚗 AI Driver Drowsiness Detection</h1>
+
+<div class="container">
+
+<div class="video">
+
+<img src="/video_feed">
+
+</div>
+
+<div class="panel">
+
+<div class="card">
+
+<h3>Eye Aspect Ratio</h3>
+<p id="ear">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Mouth Aspect Ratio</h3>
+<p id="mar">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Head Tilt</h3>
+<p id="head">0°</p>
+
+</div>
+
+<div class="card">
+
+<h3>Status</h3>
+<p id="status">Normal</p>
+
+</div>
+
+</div>
+
+</div>
+
+<audio id="alarm" src="/static/alarm.mp3"></audio>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>
